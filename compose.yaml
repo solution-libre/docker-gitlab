@@ -23,6 +23,7 @@ services:
       GITLAB_OMNIBUS_CONFIG: |
         external_url "https://${GITLAB_SUBDOMAIN}.${DOMAIN}"
         gitlab_pages['enable'] = ${PAGES_ENABLE:-false}
+        gitlab_pages['internal_gitlab_server'] = "http://${GITLAB_SUBDOMAIN}.${DOMAIN}"
         gitlab_pages['listen_proxy'] = "0.0.0.0:8090"
         gitlab_pages['namespace_in_path'] = true
         gitlab_rails['external_diffs_enabled'] = true
