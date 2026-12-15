@@ -7,7 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- markdownlint-configure-file { "MD024": { "siblings_only": true } } -->
 
-## [3.0.0] 2026-04-07
+## [UNRELEASE]
+
+### Added
+
+- Support of Pages
+
+## [3.0.0] - 2026-04-07
 
 ### Added
 
@@ -22,7 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Rename `docker-volumes` directory to `volumes`.
 - Improve Traefik labels organization across compose files.
 
-## [2.0.0] 2022-07-15
+## [2.0.0] - 2022-07-15
 
 ### Added
 
@@ -36,13 +42,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Use Docker Compose plugin.
 - Put the runner in its own network.
 
-## [1.1.0] 2022-06-22
+## [1.1.0] - 2022-06-22
 
 ### Added
 
 - Add Mattermost configuration.
 
-## [1.0.0] 2021-02-09
+## [1.0.0] - 2021-02-09
 
 ### Added
 
@@ -59,7 +65,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix default GitLab config with reverse proxy.
 - Fix README syntax.
 
-## [0.3.0] 2019-05-27
+## [0.3.0] - 2019-05-27
 
 ### Added
 
@@ -69,13 +75,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Use named volumes.
 
-## [0.2.0] 2018-12-06
+## [0.2.0] - 2018-12-06
 
 ### Added
 
 - Add a GitLab Runner.
 
-## [0.1.0] 2018-04-10
+## [0.1.0] - 2018-04-10
 
 ### Added
 
