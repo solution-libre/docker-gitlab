@@ -22,6 +22,9 @@ services:
     environment:
       GITLAB_OMNIBUS_CONFIG: |
         external_url "https://${GITLAB_SUBDOMAIN}.${DOMAIN}"
+        gitlab_pages['enable'] = ${PAGES_ENABLE:-false}
+        gitlab_pages['listen_proxy'] = "0.0.0.0:8090"
+        gitlab_pages['namespace_in_path'] = true
         gitlab_rails['external_diffs_enabled'] = true
         gitlab_rails['extra_matomo_site_id'] = '5'
         gitlab_rails['extra_matomo_url'] = 'matomo.solution-libre.fr'
@@ -65,6 +68,8 @@ services:
         nginx['listen_port'] = '80'
         nginx['listen_https'] = false
         nginx['real_ip_trusted_addresses'] = ${NGINX_REAL_IP_TRUSTED_ADDRESSES:-[]}
+        pages_external_url "https://${PAGES_SUBDOMAIN}.${DOMAIN}"
+        pages_nginx['enable'] = false
         registry['enable'] = ${REGISTRY_ENABLE:-false}
         registry_external_url "https://${REGISTRY_SUBDOMAIN}.${DOMAIN}"
         registry_nginx['enable'] = false
