@@ -18,6 +18,9 @@
 | `OBJECT_STORAGE_ENDPOINT`          | The Object Storage endpoint URL                                             | `https://s3.domain.tld`        |
 | `OBJECT_STORAGE_REGION`            | The Object Storage region                                                   | `your-s3-region`               |
 | `OBJECT_STORAGE_SECRET_KEY`        | The Object Storage secret key                                               | `s3-secret-key`                |
+| `PAGES_ACCESS_CONTROL`             | Whether Pages access control is enabled                                     | `false`                        |
+| `PAGES_ENABLE`                     | To enable Pages set `true`. To disable Pages leave empty.                   |                                |
+| `PAGES_SUBDOMAIN`                  | The Pages subdomain                                                         | `pages`                        |
 | `REGISTRY_ENABLE`                  | To enable Registry set `true`. To disable Registry leave empty.             |                                |
 | `REGISTRY_SUBDOMAIN`               | The Registry subdomain                                                      | `registry`                     |
 | `REGISTRY_STORAGE_ACCESS_KEY`      | The Registry S3 access key                                                  | `${OBJECT_STORAGE_ACCESS_KEY}` |
